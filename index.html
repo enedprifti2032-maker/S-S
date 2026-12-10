@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Spot | Homemade Bakes & Goods</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="header">
+    <a class="logo" href="#home">✿ Sweet Spot</a>
+
+    <button class="language-toggle" id="language-toggle">
+      EN | AL
+    </button>
+
+    <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+
+    <nav class="nav">
+      <a href="#home" data-en="Home" data-sq="Kryefaqja">Home</a>
+      <a href="#menu" data-en="Our Products" data-sq="Produktet">Our Products</a>
+      <a href="#story" data-en="Our Story" data-sq="Historia jonë">Our Story</a>
+      <a href="#contact" data-en="Contact" data-sq="Kontakt">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow" data-en="FRESHLY MADE · MADE WITH CARE"
+           data-sq="TË PËRGATITURA ME KUJDES">
+          FRESHLY MADE · MADE WITH CARE
+        </p>
+
+        <h1 data-en="Fresh from<br>our hands to <em>you.</em>"
+            data-sq="Nga duart<br>tona tek <em>ju.</em>">
+          Fresh from<br>our hands to <em>you.</em>
+        </h1>
+
+        <p class="intro"
+           data-en="Discover our homemade treats and lovely handmade goods, created with care and a whole lot of creativity."
+           data-sq="Zbuloni ëmbëlsirat tona dhe produktet e bukura të punuara me dorë, të krijuara me kujdes dhe kreativitet.">
+          Discover our homemade treats and lovely handmade goods,
+          created with care and a whole lot of creativity.
+        </p>
+
+        <a href="#menu" class="button"
+           data-en="Explore our products ↓"
+           data-sq="Shiko produktet ↓">
+          Explore our products ↓
+        </a>
+
+        <p class="small-note"
+           data-en="✦ Made with care. Shared with joy."
+           data-sq="✦ Krijuar me kujdes. Ndarë me gëzim.">
+          ✦ Made with care. Shared with joy.
+        </p>
+      </div>
+
+      <div class="hero-visual">
+        <div class="circle"></div>
+        <div class="hero-food">🧁</div>
+        <div class="float-cookie">🍪</div>
+        <div class="float-croissant">🧶</div>
+        <div class="stamp">MADE WITH<br>♥ & CARE</div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow" data-en="OUR COLLECTION" data-sq="KOLEKSIONI YNË">OUR COLLECTION</p>
+          <h2 data-en="Find your <em>favourite.</em>"
+              data-sq="Gjej të <em>preferuarën.</em>">
+            Find your <em>favourite.</em>
+          </h2>
+        </div>
+
+        <p data-en="Something lovely for everyone."
+           data-sq="Diçka e bukur për të gjithë.">
+          Something lovely for everyone.
+        </p>
+      </div>
+
+      <div class="category-buttons">
+        <button class="category-btn active" data-category="edibles"
+                data-en="Edibles 🍪" data-sq="Ushqime 🍪">
+          Edibles 🍪
+        </button>
+
+        <button class="category-btn" data-category="goods"
+                data-en="Goods 🧶" data-sq="Produkte 🧶">
+          Goods 🧶
+        </button>
+      </div>
+
+      <!-- EDIBLES -->
+      
+<!-- EDIBLES -->
+<div class="cards product-category active" id="edibles">
+
+  <article class="treat-card">
+    <div class="treat-image pink">🍫</div>
+    <div class="treat-details">
+      <div>
+        <h3 data-en="Chocolate Brownie" data-sq="Brownie me çokollatë">Chocolate Brownie</h3>
+        <p data-en="Rich and chocolatey." data-sq="I pasur me çokollatë.">Rich and chocolatey.</p>
+      </div>
+      <strong>€2.50</strong>
+    </div>
+  </article>
+
+  <article class="treat-card">
+    <div class="treat-image green">🍪</div>
+    <div class="treat-details">
+      <div>
+        <h3 data-en="Chocolate Cookie" data-sq="Biskotë me çokollatë">Chocolate Cookie</h3>
+        <p data-en="A golden classic." data-sq="Një klasik i artë.">A golden classic.</p>
+      </div>
+      <strong>€1.50</strong>
+    </div>
+  </article>
+
+  <article class="treat-card">
+    <div class="treat-image yellow">🔥</div>
+    <div class="treat-details">
+      <div>
+        <h3 data-en="S'mores" data-sq="S'mores">S'mores</h3>
+        <p data-en="Toasty, gooey and sweet." data-sq="Të pjekura, të buta dhe të ëmbla.">Toasty, gooey and sweet.</p>
+      </div>
+      <strong>€2.50</strong>
+    </div>
+  </article>
+
+  <article class="treat-card">
+    <div class="treat-image pink">🍪</div>
+    <div class="treat-details">
+      <div>
+        <h3 data-en="Nutella Biscuits" data-sq="Biskota me Nutella">Nutella Biscuits</h3>
+        <p data-en="Filled with delicious Nutella." data-sq="Të mbushura me Nutella të shijshme.">Filled with delicious Nutella.</p>
+      </div>
+      <strong>€2.00</strong>
+    </div>
+  </article>
+
+</div>
+
+
+      <!-- GOODS -->
+      <div class="cards product-category" id="goods">
+
+        <article class="treat-card">
+          <div class="treat-image pink">🧶</div>
+          <div class="treat-details">
+            <div>
+              <h3 data-en="Crochet Creations" data-sq="Punime me grep">Crochet Creations</h3>
+              <p data-en="Handmade with love." data-sq="Punuar me dorë me dashuri.">Handmade with love.</p>
+            </div>
+            <strong>€7.00</strong>
+          </div>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-image green">☕</div>
+          <div class="treat-details">
+            <div>
+              <h3 data-en="Cristmas Mugs" data-sq="Filxhanë Krishtlindje">Cristmas Mugs</h3>
+              <p data-en="A little joy in every cup." data-sq="Pak gëzim në çdo filxhan.">A little joy in every cup.</p>
+            </div>
+            <strong>€10.00</strong>
+          </div>
+        </article>
+
+        <article class="treat-card">
+          <div class="treat-image yellow">🌼</div>
+          <div class="treat-details">
+            <div>
+              <h3 data-en="Decorations" data-sq="Dekorime">Decorations</h3>
+              <p data-en="Little details for your space." data-sq="Detaje të vogla për ambientin tënd.">Little details for your space.</p>
+            </div>
+            <strong>€4.00</strong>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story-art">
+        <span>🥣</span><span>🧶</span><span>🧁</span>
+      </div>
+
+      <div class="story-copy">
+        <p class="eyebrow" data-en="A LITTLE ABOUT US" data-sq="PAK RRETH NESH">A LITTLE ABOUT US</p>
+
+        <h2 data-en="Made with care.<br><em>Made for you.</em>"
+            data-sq="Krijuar me kujdes.<br><em>Krijuar për ju.</em>">
+          Made with care.<br><em>Made for you.</em>
+        </h2>
+
+        <p data-en="Sweet Spot is all about homemade treats and handmade creations. We believe the best things are made with care, shared with friends, and enjoyed one moment at a time."
+           data-sq="Sweet Spot ka të bëjë me ëmbëlsirat e përgatitura në shtëpi dhe krijimet e punuara me dorë. Besojmë se gjërat më të bukura krijohen me kujdes dhe ndahen me miqtë.">
+          Sweet Spot is all about homemade treats and handmade creations.
+          We believe the best things are made with care, shared with friends,
+          and enjoyed one moment at a time.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow" data-en="LET'S CONNECT" data-sq="NA KONTAKTONI">LET'S CONNECT</p>
+
+      <h2 data-en="Have a <em>lovely</em> day."
+          data-sq="Kalofshi një ditë <em>të bukur.</em>">
+        Have a <em>lovely</em> day.
+      </h2>
+
+      <p data-en="Want to know more about our bake sale? Get in touch!"
+         data-sq="Dëshironi të dini më shumë për panairin tonë? Na kontaktoni!">
+        Want to know more about our bake sale? Get in touch!
+      </p>
+
+      <a class="button dark" href="mailto:hello@example.com"
+         data-en="Email us ↗" data-sq="Na dërgoni email ↗">
+        Email us ↗
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">✿ Sweet Spot</a>
+    <p data-en="Homemade with care · Bake Sale 2026"
+       data-sq="Përgatitur me kujdes · Panair 2026">
+      Homemade with care · Bake Sale 2026
+    </p>
+    <a href="#home" data-en="Back to top ↑" data-sq="Në krye ↑">Back to top ↑</a>
+  </footer>
+
+</body>
+</html>
